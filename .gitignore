@@ -1,0 +1,10 @@
+# Fichiers privés et exports locaux
+/uploads/*
+/.env
+/.env.*
+*.log
+*.bak
+*.zip
+*.sql
+!/BD_sql/base.sql
+!/BD_sql/migration_tarifs.sql

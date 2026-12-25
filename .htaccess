@@ -1,0 +1,8 @@
+# Apache ouvre la page client sur cet ordinateur.
+Options -Indexes
+DirectoryIndex client.php
+Require local
+# Les autres pages PHP peuvent inclure ces fichiers en interne.
+<FilesMatch "^(commun|session|routeur)\.php$">
+    Require all denied
+</FilesMatch>
